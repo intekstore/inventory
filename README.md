@@ -35,3 +35,8 @@ Data stays on the device. Backup files are not encrypted, so store them safely.
 ## Developer
 Palani, Founder & CEO, [Inteksoft Solutions](https://inteksoft.in), Chennai, India
 inteksoft@proton.me
+
+## Links
+- Website: https://inteksoft.in
+- Source: https://github.com/intekstore/inventory
+- Downloads: https://github.com/intekstore/inventory/releases
