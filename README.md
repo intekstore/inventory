@@ -1,42 +1,44 @@
-<p align="center"><img src="docs/images/banner.png" alt="Stock Manager"></p>
+<p align="center"><img src="docs/images/icon.png" width="112" alt="Stock Manager icon"></p>
 
-# Stock Manager
+<h1 align="center">Stock Manager</h1>
 
-An offline Android app for keeping stock: receive, issue and track items on one phone.
+<p align="center">Know your stock, right from your phone.</p>
 
-## Features
-- Home dashboard with total, in-stock and low-stock counts, search and recent activity
-- Receive and issue stock, with the issuer's name recorded
-- Inventory, categories, history and reports
-- Import items from Excel (.xlsx)
-- Backup and restore
-- System, light and dark themes
+<p align="center"><a href="https://intekstore.github.io/inventory/#download"><b>Download</b></a> · <a href="https://intekstore.github.io/inventory/privacy.html">Privacy policy</a> · <a href="https://intekstore.github.io/inventory/terms.html">Terms of use</a></p>
 
-## Screens (design mockups with sample data)
-| Home | Dark | Issue stock | Settings |
-|---|---|---|---|
-| ![](docs/images/mockup-home-light.png) | ![](docs/images/mockup-home-dark.png) | ![](docs/images/mockup-issue-stock.png) | ![](docs/images/mockup-settings.png) |
+## About
 
-## Build
-1. Clone the repository and open it in Android Studio.
-2. Let Gradle sync.
-3. Press **Run** on a device or emulator.
+Stock Manager replaces the paper register and the scattered spreadsheet. Record what comes in, what goes out and who issued it, and see at a glance what needs restocking.
 
-## How to use
-1. Sign in, then add categories and items in **Inventory**, or import them in **Settings**.
-2. Use **Add stock** when goods arrive and **Issue stock** when they leave.
-3. Check the alerts for low items and back up regularly.
+## Who it's for
 
-**Excel format:** header row, then Name, Unit, Minimum stock, Opening stock.
+Small shops, store rooms, workshops and maintenance teams that keep stock on one phone.
 
-## Privacy
-Data stays on the device. Backup files are not encrypted, so store them safely.
+## What you can do
 
-## Developer
-Palani, Founder & CEO, [Inteksoft Solutions](https://inteksoft.in), Chennai, India
-inteksoft@proton.me
+- Add stock when goods arrive and issue it when they leave
+- Record who issued each item
+- Add a photo to every item
+- See low-stock items on the home screen
+- Import your item list from Excel
+- Create stock and transaction reports in PDF
+- Back up and restore your data
 
-## Links
-- Website: https://inteksoft.in
-- Source: https://github.com/intekstore/inventory
-- Downloads: https://github.com/intekstore/inventory/releases
+## App details
+
+| Platform | Android |
+|---|---|
+| Internet needed | No |
+| Excel import columns | Name, Unit, Minimum stock, Opening stock |
+
+## Your privacy
+
+Your data stays on your phone. Backup files are not encrypted, so keep them somewhere safe.
+
+## Get in touch
+
+Questions, problems or ideas? Write to us at [inteksoft@proton.me](mailto:inteksoft@proton.me). If something isn't working, tell us your phone model, Android version and what you were doing.
+
+---
+
+Stock Manager is an [intekstore](https://intekstore.github.io/) app.

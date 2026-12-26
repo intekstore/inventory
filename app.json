@@ -6,27 +6,33 @@
  "features": [
   [
    "Add and issue stock",
-   "Every issue records who gave it out."
+   "Every issue records who gave it out.",
+   "boxes-stacked"
   ],
   [
    "Item photos",
-   "Take one or pick from the gallery."
+   "Take one or pick from the gallery.",
+   "camera"
   ],
   [
    "Low-stock alerts",
-   "See what to restock."
+   "See what to restock.",
+   "bell"
   ],
   [
    "Excel import",
-   "Add many items from an .xlsx file."
+   "Add many items from an .xlsx file.",
+   "file-excel"
   ],
   [
    "PDF reports",
-   "Stock and transaction reports."
+   "Stock and transaction reports.",
+   "file-pdf"
   ],
   [
    "Backup and restore",
-   "Keep a copy of your data."
+   "Keep a copy of your data.",
+   "cloud-arrow-up"
   ]
  ],
  "shots": [
