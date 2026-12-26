@@ -1,0 +1,61 @@
+{
+ "name": "Stock Manager",
+ "category": "Business",
+ "tagline": "Add, issue and track stock on your Android phone.",
+ "icon": "docs/images/icon.png",
+ "features": [
+  [
+   "Add and issue stock",
+   "Every issue records who gave it out."
+  ],
+  [
+   "Item photos",
+   "Take one or pick from the gallery."
+  ],
+  [
+   "Low-stock alerts",
+   "See what to restock."
+  ],
+  [
+   "Excel import",
+   "Add many items from an .xlsx file."
+  ],
+  [
+   "PDF reports",
+   "Stock and transaction reports."
+  ],
+  [
+   "Backup and restore",
+   "Keep a copy of your data."
+  ]
+ ],
+ "shots": [
+  [
+   "docs/images/mockup-home-light.png",
+   "Home"
+  ],
+  [
+   "docs/images/mockup-home-dark.png",
+   "Dark theme"
+  ],
+  [
+   "docs/images/mockup-issue-stock.png",
+   "Issue stock"
+  ],
+  [
+   "docs/images/mockup-settings.png",
+   "Settings"
+  ]
+ ],
+ "shotsNote": "Design mockups with sample data.",
+ "privacy": [
+  [
+   "Where your data is",
+   "Items, photos, issuer names and history stay on your device."
+  ],
+  [
+   "Backups",
+   "Backup files are not encrypted, so store them safely."
+  ]
+ ]
+}
